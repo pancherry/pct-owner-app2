@@ -1,0 +1,6 @@
+{
+  "appId": "pct.owner.app2",
+  "appName": "PCTOWNER",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
